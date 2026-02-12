@@ -1,0 +1,16 @@
+# Секреты — не коммитить
+.env
+state.json
+
+# Сборка и кэш
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Сессия Telethon (если когда-то понадобится)
+*.session
+*.session-journal

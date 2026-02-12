@@ -1,0 +1,9 @@
+@echo off
+REM Сборка exe: pip install pyinstaller && python -m PyInstaller ...
+echo Installing PyInstaller...
+pip install pyinstaller
+echo Building exe...
+python -m PyInstaller --onefile --name vk_parser --noconfirm read_updates.py
+echo.
+echo Done. Exe: dist\vk_parser.exe
+echo For autostart: copy dist\vk_parser.exe and .env to one folder, add task in Task Scheduler.
